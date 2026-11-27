@@ -1,0 +1,31 @@
+{
+  "schemaVersion": 1,
+  "id": "invbuttons",
+  "version": "${version}",
+  "name": "Inventory Buttons",
+  "description": "Clickable command buttons around your inventory (spawn, home, tpa...). Drag & drop editor, held item as icon, 5 styles.",
+  "authors": [
+    "You"
+  ],
+  "license": "MIT",
+  "environment": "client",
+  "entrypoints": {
+    "client": [
+      "com.invbuttons.InvButtonsMod"
+    ]
+  },
+  "mixins": [
+    "invbuttons.mixins.json"
+  ],
+  "depends": {
+    "fabricloader": ">=0.18.0",
+    "minecraft": "~1.21.11",
+    "java": ">=21",
+    "fabric-api": "*"
+  },
+  "contact": {
+    "homepage": "https://github.com/YOUR_USERNAME/invbuttons",
+    "sources": "https://github.com/YOUR_USERNAME/invbuttons",
+    "issues": "https://github.com/YOUR_USERNAME/invbuttons/issues"
+  }
+}
